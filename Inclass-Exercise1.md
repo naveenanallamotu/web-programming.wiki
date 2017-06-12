@@ -4,7 +4,7 @@ I have created the basic Html page using different tags to display some details 
 Html: It is hypertext markup language which is used to create the web pages and they are accessed by using the web browser and it set of mark codes and symbols used for tagging the font, color and graphics and hyperlink effects.
 
 ![code](web-programming/Inclass-exercise1/documentation/codescreenshot.PNG)
-
+<p>
 Tags used for the pages html, body, h1 to h5, href, div, p, span, unorder list ul, ordered list.
 
 Html: A basic unit of an HTML document. The name of the element is given in the name of the tag, and specifies the meaning associated with a block of text. Some elements are empty since they don't effect a block of text
@@ -25,3 +25,4 @@ Unordered list:An unordered list starts with the ul tag. Each list item starts w
 orderedlist : Same as the ordered list element display by having number in front of it
 
 ![output](web-programming/Inclass-exercise1/documentation/output.PNG)
+</p>
