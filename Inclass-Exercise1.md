@@ -2,6 +2,7 @@ Welcome to the web-programming wiki!
 
 I have created the basic Html page using different tags to display some details about myself.
 Html: It is hypertext markup language which is used to create the web pages and they are accessed by using the web browser and it set of mark codes and symbols used for tagging the font, color and graphics and hyperlink effects.
+
 ![code](web-programming/Inclass-exercise1/documentation/codescreenshot.PNG)
 
 Tags used for the pages html, body, h1 to h5, href, div, p, span, unorder list ul, ordered list.
@@ -21,4 +22,6 @@ P:The p tag defines a paragraph. Browsers automatically add some space (margin) 
 Span:The span tag is like the div tag. It has no meaning at all and is mostly used for styling by using an id or class. The difference between the two is that div is a block element, It's on a separate line.
 
 Unordered list:An unordered list starts with the ul tag. Each list item starts with the li tag.
-orderedlist : Same as the ordered list element display by having number in front of it![output](web-programming/Inclass-exercise1/documentation/output.PNG)
+orderedlist : Same as the ordered list element display by having number in front of it
+
+![output](web-programming/Inclass-exercise1/documentation/output.PNG)
