@@ -21,6 +21,4 @@ P:The p tag defines a paragraph. Browsers automatically add some space (margin) 
 Span:The span tag is like the div tag. It has no meaning at all and is mostly used for styling by using an id or class. The difference between the two is that div is a block element, It's on a separate line.
 
 Unordered list:An unordered list starts with the ul tag. Each list item starts with the li tag.
-orderedlist : Same as the ordered list element display by having number in front.
-
-![output](C:\Users\NAVEENA\Documents\GitHub\web-programming\Inclass-exercise1\documentation)
+orderedlist : Same as the ordered list element display by having number in front of it![output](web-programming/Inclass-exercise1/documentation/output.PNG)
