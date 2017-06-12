@@ -10,7 +10,7 @@ Tags used for the pages html, body, h1 to h5, href, div, p, span, unorder list u
 
 Html: A basic unit of an HTML document. The name of the element is given in the name of the tag, and specifies the meaning associated with a block of text. Some elements are empty since they don't effect a block of text
 Body: The <body> tag defines the document's body. The <body> element contains all the contents of an HTML document, such as text, hyperlinks, images, tables, lists, etc.
-H1 to H6:The <h1> to <h6> tags are used to define HTML headings.<h1> defines the most important heading. <h6> defines the least important heading.
+H1 to H6:The <h1> to <h6> tags are used to define HTML headings.h1 defines the most important heading. h6 defines the least important heading.
 Href:(Hypertext REFerence) The HTML code used to create a link to another page. The HREF is an attribute of the anchor tag, which is also used to identify sections within a document.
 Div:The <div> tag defines a division or a section in an HTML document. The <div> tag is used to group block-elements to format them with CSS.
 P:The <p> tag defines a paragraph. Browsers automatically add some space (margin) before and after each <p> element.
