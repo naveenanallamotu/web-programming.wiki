@@ -3,7 +3,7 @@ Welcome to the web-programming wiki!
 I have created the basic Html page using different tags to display some details about myself.
 Html: It is hypertext markup language which is used to create the web pages and they are accessed by using the web browser and it set of mark codes and symbols used for tagging the font, color and graphics and hyperlink effects.
 
-![1](web-programming/Inclass-exercise1/documentation/codescreenshot.PNG)
+![1](https://github.com/naveenanallamotu/web-programming/blob/master/Inclass-exercise1/documentation/codescreenshot.PNG)
 
 ![code](web-programming/Inclass-exercise1/documentation/codescreenshot.PNG)
 <p>
