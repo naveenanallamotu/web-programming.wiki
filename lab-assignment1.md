@@ -5,3 +5,4 @@ I have created a new HTML page by using the  four inline style and tags like ord
 <h4>The following are images of my HTML page<h4>
 
 [[https://github.com/naveenanallamotu/web-programming/blob/master/lab-assignment1/document/output.PNG]]
+[[https://github.com/naveenanallamotu/web-programming/blob/master/lab-assignment1/document/output2.PNG]]
