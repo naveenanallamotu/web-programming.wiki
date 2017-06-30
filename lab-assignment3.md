@@ -3,11 +3,12 @@ in this project, I have created the login page and registration page after these
 The following are the outputs:
 <h2>login page:<h2>
 [[https://github.com/naveenanallamotu/web-programming/blob/master/lab-assignmnet3/documentation/output/3-w2.PNG]]
-<h2>registration:h2>
+<h2>registration:<h2>
 [[https://github.com/naveenanallamotu/web-programming/blob/master/lab-assignmnet3/documentation/output/3-w3.PNG]]
 <h2>searching for the page<h2>
 [[https://github.com/naveenanallamotu/web-programming/blob/master/lab-assignmnet3/documentation/output/3-w4.jpg]]
 <h2>result<h2>
 [[https://github.com/naveenanallamotu/web-programming/blob/master/lab-assignmnet3/documentation/output/3-w5.jpeg]]
+<h2>failed-login<h2>
 [[https://github.com/naveenanallamotu/web-programming/blob/master/lab-assignmnet3/documentation/output/3-w6.jpg]]
-[[https://github.com/naveenanallamotu/web-programming/blob/master/lab-assignmnet3/documentation/output/3-w1.jpg]]
+
