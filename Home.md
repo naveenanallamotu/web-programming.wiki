@@ -1,3 +1,6 @@
 Welcome to the web-programming wiki!
-In class Exercise 1 : https://github.com/naveenanallamotu/web-programming/wiki/Inclass-Exercise1 lab-assignmnet1:https://github.com/naveenanallamotu/web-programming/wiki/lab-assignment1
-lab-assigment2:https://github.com/naveenanallamotu/web-programming/wiki/lab-assignment2
+In class Exercise 1 : https://github.com/naveenanallamotu/web-programming/wiki/Inclass-Exercise1 lab-assignmnet1:https://github.com/naveenanallamotu/web-programming/wiki/lab-assignment1    <br>
+lab-assigment2:https://github.com/naveenanallamotu/web-programming/wiki/lab-assignment2  <br>
+lab-assignment3:https://github.com/naveenanallamotu/web-programming/wiki/lab-assignment3  <br>
+lab-assignment4:https://github.com/naveenanallamotu/web-programming/wiki/lab-assignment4  <br>
+lab-assignment5:https://github.com/naveenanallamotu/web-programming/wiki/lab-assignmnet5  <br>
