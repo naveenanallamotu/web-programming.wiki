@@ -13,5 +13,6 @@ student page
 [[https://github.com/naveenanallamotu/web-programming/blob/master/lab-assignmnet6/documentation/6-9.PNG]]
 Editing the students
 [[https://github.com/naveenanallamotu/web-programming/blob/master/lab-assignmnet6/documentation/6-10.PNG]]
+for all images see documentation
 students add page
 [[https://github.com/naveenanallamotu/web-programming/blob/master/lab-assignmnet6/documentation/6-11.PNG]]
