@@ -4,3 +4,4 @@ lab-assigment2:https://github.com/naveenanallamotu/web-programming/wiki/lab-assi
 lab-assignment3:https://github.com/naveenanallamotu/web-programming/wiki/lab-assignment3  <br>
 lab-assignment4:https://github.com/naveenanallamotu/web-programming/wiki/lab-assignment4  <br>
 lab-assignment5:https://github.com/naveenanallamotu/web-programming/wiki/lab-assignmnet5  <br>
+lab-assignmnet6:https://github.com/naveenanallamotu/web-programming/wiki/lab-assignment-7 <br>
