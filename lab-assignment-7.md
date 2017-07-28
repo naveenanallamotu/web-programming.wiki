@@ -3,5 +3,6 @@ Data visualization, JavaScript library. ... D3.js (or just D3 for Data-Driven Do
 I downloaded the JSON data using the twitter API and given that JSON files as input to my js file and displayed as bubbles chart
 [[https://github.com/naveenanallamotu/web-programming/blob/master/lab-assignmnet7/documentation/7-2.PNG]]
 I tried to display the count of employees in each stream I statically create d the CSV file and given as input both visualization below are screenshots
-[[https://github.com/naveenanallamotu/web-programming/blob/master/lab-assignmnet7/documentation/7-1.PNG]]
+<h1>histograms and piecharts</h1>
+[[https://github.com/naveenanallamotu/web-programming/blob/master/lab-assignmnet7/documentation/7-1.PNG]]<br><br>
 [[https://github.com/naveenanallamotu/web-programming/blob/master/lab-assignmnet7/documentation/Screenshot%20(23).png]]
