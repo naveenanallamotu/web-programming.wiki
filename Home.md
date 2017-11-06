@@ -7,4 +7,5 @@ lab-assignment5:https://github.com/naveenanallamotu/web-programming/wiki/lab-ass
 lab-assignmnet6:https://github.com/naveenanallamotu/web-programming/wiki/lab-assignment-7 <br>
 
 <h1>Mobile development</h1>
-lab-assignmnet1:https://github.com/naveenanallamotu/web-programming/wiki/MobileDevelopmentAPP <br>
+lab-assignmnet1:<br>
+https://github.com/naveenanallamotu/web-programming/wiki/MobileDevelopmentAPP <br>
