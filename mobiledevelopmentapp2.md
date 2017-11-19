@@ -13,5 +13,5 @@ it also has login page as well for this application.
 In this application new search same it has the login and new search. Images are below
 [[https://github.com/naveenanallamotu/web-programming/blob/master/moblie%20lab%20assignment%202/documentation/newapplication/newapp1.jpg]]
 [[https://github.com/naveenanallamotu/web-programming/blob/master/moblie%20lab%20assignment%202/documentation/newapplication/newapp3.jpg]]
-[[https://github.com/naveenanallamotu/web-programming/blob/master/moblie%20lab%20assignment%202/documentation/newapplication/newedited.jpg]]
+[[https://github.com/naveenanallamotu/web-programming/blob/master/moblie%20lab%20assignment%202/documentation/newapplication/newsapp4.jpg]]
 [[https://github.com/naveenanallamotu/web-programming/blob/master/moblie%20lab%20assignment%202/documentation/newapplication/newsapp2.jpg]]
